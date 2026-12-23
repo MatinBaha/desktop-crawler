@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs & packaged installers
+dist/
+dist-electron/
+dist-installer/
+*.blockmap
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment & local settings
+.env
+.env.local
+.DS_Store
+Thumbs.db
